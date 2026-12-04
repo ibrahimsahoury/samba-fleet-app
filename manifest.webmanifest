@@ -1,0 +1,13 @@
+{
+  "name":"Samba Fleet — إدارة الحركة والنقل",
+  "short_name":"Samba Fleet",
+  "id":"./",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#f6f3ee",
+  "theme_color":"#1a5361",
+  "lang":"ar",
+  "dir":"rtl",
+  "icons":[{"src":"fleet-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
